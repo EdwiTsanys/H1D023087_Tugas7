@@ -175,4 +175,10 @@ lib/
 7. **User Input Validation**: Form validation dan error handling
 
 ## Screnshoot Tampilan
-
+<img width="613" height="876" alt="Image" src="https://github.com/user-attachments/assets/fe27335c-b6b5-40b8-97d2-45f45859c192" />
+<img width="619" height="866" alt="Image" src="https://github.com/user-attachments/assets/a29f8a56-5962-42a6-a222-206ea68b1597" />
+<img width="619" height="881" alt="Image" src="https://github.com/user-attachments/assets/8cc9c4b1-efe1-44d9-8aed-ec0f21f13157" />
+<img width="617" height="881" alt="Image" src="https://github.com/user-attachments/assets/b41fc2c6-3fd1-4cea-8ede-b9411e218d0c" />
+<img width="614" height="875" alt="Image" src="https://github.com/user-attachments/assets/79ce284d-2f7e-459e-8ce6-e0af7ca5b906" />
+<img width="615" height="877" alt="Image" src="https://github.com/user-attachments/assets/c71b996a-bda6-492a-911a-f881bafd4c28" />
+<img width="622" height="874" alt="Image" src="https://github.com/user-attachments/assets/d1820e91-d643-4315-ac82-6f29bbd6ee8a" />
